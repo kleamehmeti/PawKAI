@@ -14,9 +14,12 @@ Repository: https://github.com/kleamehmeti/PawKAI
 
 ## The idea
 
-What the program does, in two sentences: PawKAI is a console program for a veterinary clinic that keeps track of owners, their pets and every visit. It shows which pets are due for a check-up and calculates each owner's bill.
+What the program does, in two sentences: 
+PawKAI is a console program for a veterinary clinic that keeps track of owners, their pets and every visit. It shows which pets are due for a check-up and calculates each owner's bill.
 
-Who uses it, and what they want to get done: The clinic staff, who want to register owners and pets, record visits, see which pets are due for a check-up and give an owner their bill.
+
+Who uses it, and what they want to get done:
+The clinic staff, who want to register owners and pets, record visits, see which pets are due for a check-up and give an owner their bill.
 
 ## Classes
 
