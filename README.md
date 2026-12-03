@@ -1,1 +1,129 @@
 # PawKAI
+
+**PawKAI** is a console program for a veterinary clinic. It keeps track of owners, their
+pets and every visit, shows which pets are due for a check-up and calculates each owner's
+bill.
+
+It is built for the clinic staff, who need to register owners and pets, record visits, see
+which pets are due for a check-up and give an owner their bill. The project covers classes
+and objects, encapsulation, inheritance with an abstract class, polymorphism and enums.
+
+## What it does
+
+- **Owners and pets:** each owner has contact details and a list of pets. Only the owner changes that list.
+- **Three kinds of pet:** dogs (with a weight), cats (indoor or outdoor) and rabbits.
+- **Visits:** each visit records its type, the day it happened and the price charged.
+- **Visit types:** `CHECKUP`, `VACCINATION` and `TREATMENT`, each with its own price.
+- **Pricing:** large dogs cost more, a cat's price depends on whether it lives indoors, and rabbits pay extra for treatments.
+- **Check-ups:** old dogs, outdoor cats and rabbits are due for check-ups more often.
+- **Bills:** an owner's bill adds up every visit across all of their pets.
+
+## Classes
+
+| Class | Responsibility |
+|---|---|
+| `Clinic` | Keeps all registered owners and loops over a list of `Pet`, for example to find the pets due for a check-up or to let each pet make its sound. |
+| `Owner` | Holds an owner's contact details and their pets, and adds up their bill. |
+| `Pet` | Abstract class that holds a pet's visits and declares the methods each animal does its own way. |
+| `Dog` | A pet with a weight. Large dogs cost more and old dogs need check-ups more often. |
+| `Cat` | A pet that is indoor or outdoor. Outdoor cats need check-ups more often. |
+| `Rabbit` | A pet with frequent check-ups whose treatments cost extra. |
+| `Visit` | Records one visit: its type, the day it happened and the price charged. |
+| `VisitType` | Enum of the kinds of visit the clinic offers, each with its price. |
+
+```mermaid
+classDiagram
+    class Pet {
+        <<abstract>>
+        +makeSound()*
+        +getCheckupIntervalMonths()*
+        +calculatePrice(VisitType)*
+    }
+    class VisitType {
+        <<enumeration>>
+        CHECKUP
+        VACCINATION
+        TREATMENT
+    }
+    Clinic o-- Owner
+    Owner *-- Pet
+    Pet <|-- Dog
+    Pet <|-- Cat
+    Pet <|-- Rabbit
+    Pet *-- Visit
+    Visit --> VisitType
+```
+
+### Polymorphism
+
+`Pet` declares three methods that each subclass does its own way:
+
+| Method | Dog | Cat | Rabbit |
+|---|---|---|---|
+| `makeSound()` | barks | meows | squeaks |
+| `getCheckupIntervalMonths()` | depends on its age | depends on whether it lives indoors | frequent |
+| `calculatePrice(VisitType type)` | depends on its weight | depends on whether it lives indoors | extra for treatments |
+
+`Clinic` loops over a list of `Pet` and calls these methods without knowing which animal
+each one is.
+
+## Running
+
+Requirements: a JDK.
+
+<!-- Adjust the source folder and the main class name if they differ in the repository. -->
+```bash
+git clone https://github.com/kleamehmeti/PawKAI.git
+```
+
+```bash
+cd PawKAI
+```
+
+```bash
+javac -d out $(find src -name "*.java")
+```
+
+```bash
+java -cp out Main
+```
+
+The program opens a menu with these actions:
+
+| Option | Action |
+|---|---|
+| 1 | Register an owner and a pet |
+| 2 | Record a visit |
+| 3 | Show the pets due for a check-up |
+| 4 | Show an owner's bill |
+| 5 | Show all pets, each with its own sound |
+
+## Roadmap
+
+Sprint 2 will turn this version into the finished program:
+
+- real dates instead of day numbers;
+- saving the data to a file;
+- tests for when check-ups fall due;
+- a window that shows the day's appointments.
+
+## Use of AI
+
+This README was drafted with the help of AI (Claude by Anthropic, used through Claude Code)
+from the team's project card. The team reviewed it.
+
+## Authors
+
+- [Klea Mehmeti](https://github.com/kleamehmeti)
+- [Ilari Xhoxha](https://github.com/ilarixhoxha)
+- [Adelajda Muzhaqi](https://github.com/adelajda-muzhaqi)
+
+## Team and responsibilities
+
+Each member builds one pet class and two other parts first.
+
+| | Klea Mehmeti | Ilari Xhoxha | Adelajda Muzhaqi |
+|---|---|---|---|
+| **Builds first** | `Pet`, `Dog`, `VisitType` | `Cat`, `Visit`, `Owner` | `Rabbit`, `Clinic`, the console menu |
+
+Klea owns the repository.
