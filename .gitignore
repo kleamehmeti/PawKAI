@@ -1,0 +1,16 @@
+# Eclipse
+bin/
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled output (javac -d out, IntelliJ)
+out/
+*.class
+
+# macOS
+.DS_Store
