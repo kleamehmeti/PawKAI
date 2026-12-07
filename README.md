@@ -109,8 +109,7 @@ Sprint 2 will turn this version into the finished program:
 
 ## Use of AI
 
-This README was drafted with the help of AI (Claude by Anthropic, used through Claude Code)
-from the team's project card. The team reviewed it.
+We use AI tools throughout the project to help improve our documentation. Every AI-assisted change is reviewed and edited by the team before it's committed.
 
 ## Authors
 
