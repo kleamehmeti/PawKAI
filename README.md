@@ -124,5 +124,3 @@ Each member builds one pet class and two other parts first.
 | | Klea Mehmeti | Ilari Xhoxha | Adelajda Muzhaqi |
 |---|---|---|---|
 | **Builds first** | `Pet`, `Dog`, `VisitType` | `Cat`, `Visit`, `Owner` | `Rabbit`, `Clinic`, the console menu |
-
-Klea owns the repository.
