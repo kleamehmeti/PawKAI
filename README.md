@@ -13,9 +13,9 @@ and objects, encapsulation, inheritance with an abstract class, polymorphism and
 - **Owners and pets:** each owner has contact details and a list of pets. Only the owner changes that list.
 - **Three kinds of pet:** dogs (with a weight), cats (indoor or outdoor) and rabbits.
 - **Visits:** each visit records its type, the day it happened and the price charged.
-- **Visit types:** `CHECKUP`, `VACCINATION` and `TREATMENT`, each with its own price.
-- **Pricing:** large dogs cost more, a cat's price depends on whether it lives indoors, and rabbits pay extra for treatments.
-- **Check-ups:** old dogs, outdoor cats and rabbits are due for check-ups more often.
+- **Visit types:** `CHECKUP`, `VACCINATION` and `TREATMENT`, each with a label for people and its base price (2000, 3000 and 5000 lek).
+- **Pricing:** dogs over 25 kg pay 20% more, a cat's price depends on whether it lives indoors, and rabbits pay extra for treatments.
+- **Check-ups:** dogs older than 7 need one every 6 months instead of every 12; outdoor cats and rabbits are due for check-ups more often.
 - **Bills:** an owner's bill adds up every visit across all of their pets.
 
 ## Classes
@@ -24,12 +24,12 @@ and objects, encapsulation, inheritance with an abstract class, polymorphism and
 |---|---|
 | `Clinic` | Keeps all registered owners and loops over a list of `Pet`, for example to find the pets due for a check-up or to let each pet make its sound. |
 | `Owner` | Holds an owner's contact details and their pets, and adds up their bill. |
-| `Pet` | Abstract class that holds a pet's visits and declares the methods each animal does its own way. |
-| `Dog` | A pet with a weight. Large dogs cost more and old dogs need check-ups more often. |
+| `Pet` | Abstract class that gives every pet its own id (P-1001, P-1002, ...), holds its visits and declares the methods each animal does its own way. Its visit list can be read from outside but not changed. |
+| `Dog` | A pet with a weight. Dogs over 25 kg pay 20% more, and dogs older than 7 need a check-up every 6 months instead of every 12. |
 | `Cat` | A pet that is indoor or outdoor. Outdoor cats need check-ups more often. |
 | `Rabbit` | A pet with frequent check-ups whose treatments cost extra. |
 | `Visit` | Records one visit: its type, the day it happened and the price charged. |
-| `VisitType` | Enum of the kinds of visit the clinic offers, each with its price. |
+| `VisitType` | Enum of the kinds of visit the clinic offers, each with a label for people and its base price. |
 
 ```mermaid
 classDiagram
@@ -61,8 +61,8 @@ classDiagram
 | Method | Dog | Cat | Rabbit |
 |---|---|---|---|
 | `makeSound()` | barks | meows | squeaks |
-| `getCheckupIntervalMonths()` | depends on its age | depends on whether it lives indoors | frequent |
-| `calculatePrice(VisitType type)` | depends on its weight | depends on whether it lives indoors | extra for treatments |
+| `getCheckupIntervalMonths()` | 6 months if older than 7, otherwise 12 | depends on whether it lives indoors | frequent |
+| `calculatePrice(VisitType type)` | 20% more if over 25 kg | depends on whether it lives indoors | extra for treatments |
 
 `Clinic` loops over a list of `Pet` and calls these methods without knowing which animal
 each one is.
