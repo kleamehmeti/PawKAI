@@ -1,8 +1,49 @@
+import java.util.ArrayList;
+import java.util.List;
 
 public class Owner {
-
-	public Owner() {
-		// TODO Auto-generated constructor stub
+	private final String name;
+	private final String phone;
+	private final List<Pet> pets = new ArrayList<>();
+	
+	public Owner(String name, String phone) {
+		if (name == null || name.isBlank()) {
+			throw new IllegalArgumentException("Emri nuk mund te jete bosh.");
+		}
+		this.name = name;
+		this.phone = phone;
 	}
-
+	
+	public void addPet(Pet pet) {
+		pets.add(pet);
+	}
+	
+	public Pet findPet(String petName) {
+		for (Pet pet : pets) {
+			if (pet.getName().equalsIgnoreCase(petName)) {
+				return pet;
+			}
+		}
+		throw new IllegalArgumentException("Kafsha nuk u gjet: " + petName);
+	}
+	
+	public double getBill() {
+		double total = 0;
+		for (Pet pet : pets) {
+			total += pet.getTotalCost();
+		}
+		return total;
+	}
+	
+	public String getName() {
+		return name;
+	}
+	
+	public String getPhone() {
+		return phone;
+	}
+	
+	public List<Pet> getPets() {
+		return new ArrayList<>(pets);
+	}
 }
