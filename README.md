@@ -33,29 +33,6 @@ and objects, encapsulation, inheritance with an abstract class, polymorphism and
 
 ![PawKAI class diagram](pawkai-class-diagram.svg)
 
-```mermaid
-classDiagram
-    class Pet {
-        <<abstract>>
-        +makeSound()*
-        +getCheckupIntervalMonths()*
-        +calculatePrice(VisitType)*
-    }
-    class VisitType {
-        <<enumeration>>
-        CHECKUP
-        VACCINATION
-        TREATMENT
-    }
-    Clinic o-- Owner
-    Owner *-- Pet
-    Pet <|-- Dog
-    Pet <|-- Cat
-    Pet <|-- Rabbit
-    Pet *-- Visit
-    Visit --> VisitType
-```
-
 ### Polymorphism
 
 `Pet` declares three methods that each subclass does its own way:
