@@ -31,6 +31,8 @@ and objects, encapsulation, inheritance with an abstract class, polymorphism and
 | `Visit` | Records one visit: its type, the day it happened and the price charged. |
 | `VisitType` | Enum of the kinds of visit the clinic offers, each with a label for people and its base price. |
 
+![PawKAI class diagram](pawkai-class-diagram.svg)
+
 ```mermaid
 classDiagram
     class Pet {
