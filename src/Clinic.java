@@ -43,14 +43,24 @@ public class Clinic {
         return false;
     }
 
-    /** Gjen pronarin sipas emrit, pa dalluar shkronjat e mëdha nga të voglat. */
+    /** Gjen pronarin sipas emrit, pa dalluar shkronjat e mëdha. Kthen null nëse nuk e gjen. */
     public Owner findOwner(String ownerName) {
         for (Owner owner : owners) {
             if (owner.getName().equalsIgnoreCase(ownerName)) {
                 return owner;
             }
         }
-        throw new IllegalArgumentException("Owner not found: " + ownerName);
+        return null;
+    }
+
+    /** Gjen një kafshë të pronarit sipas emrit. Kthen null nëse nuk e gjen. */
+    public Pet findPet(Owner owner, String petName) {
+        for (Pet pet : owner.getPets()) {
+            if (pet.getName().equalsIgnoreCase(petName)) {
+                return pet;
+            }
+        }
+        return null;
     }
 
     /** Kthen një kopje që nuk ndryshohet, që askush nga jashtë të mos shtojë apo heqë pronarë. */

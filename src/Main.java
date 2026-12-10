@@ -8,6 +8,7 @@ public class Main {
         Scanner in = new Scanner(System.in);
         new ClinicConsole(clinic, in).run();
     }
+    
 
     /** Të dhëna shembull, që menuja të ketë diçka për të treguar që në fillim. */
     private static void addSampleData(Clinic clinic) {
