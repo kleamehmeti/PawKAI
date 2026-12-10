@@ -127,7 +127,7 @@ public class ClinicConsole {
         }
 
         int month = toInt(ask("Month (1 or more): "));
-        if (month < 1 || month > 12) {
+        if (month < 1 ) {
             System.out.println("That is not a month.");
             return;
         }
@@ -138,7 +138,7 @@ public class ClinicConsole {
 
     private void showPetsDueForCheckup() {
         int month = toInt(ask("Current month: "));
-        if (month < 1 || month > 12) {
+        if (month < 1) {
             System.out.println("That is not a month.");
             return;
         }
