@@ -1,232 +1,251 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1839" height="1489" viewBox="0 0 1839 1489">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="2244" viewBox="0 0 1180 2244">
+<title>PawKAI class diagram</title>
 <defs>
+  <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
   <marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
-    <path d="M1,1.5 L11,6 L1,10.5" fill="none" stroke="#4b5563" stroke-width="1.4"/></marker>
-  <marker id="tri" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
-    <path d="M1,1 L15,8 L1,15 Z" fill="#ffffff" stroke="#4b5563" stroke-width="1.4"/></marker>
-  <marker id="dia" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto">
-    <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#ffffff" stroke="#4b5563" stroke-width="1.4"/></marker>
-  <marker id="diaf" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto">
-    <path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1.4"/></marker>
+    <path d="M1,1.5 L11,6 L1,10.5" fill="none" stroke="#475569" stroke-width="1.6"/></marker>
+  <marker id="tri" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#ffffff" stroke="#475569" stroke-width="1.6"/></marker>
+  <marker id="dia" viewBox="0 0 22 12" refX="1" refY="6" markerWidth="22" markerHeight="12" orient="auto">
+    <path d="M1,6 L11,1 L21,6 L11,11 Z" fill="#ffffff" stroke="#475569" stroke-width="1.6"/></marker>
+  <marker id="diaf" viewBox="0 0 22 12" refX="1" refY="6" markerWidth="22" markerHeight="12" orient="auto">
+    <path d="M1,6 L11,1 L21,6 L11,11 Z" fill="#475569" stroke="#475569" stroke-width="1.6"/></marker>
 </defs>
-<rect width="1839" height="1489" fill="#fcfcfd"/>
-<text x="48" y="58" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2937">PawKAI · class diagram</text>
-<text x="48" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6b7280">The menu runs the clinic, the clinic keeps owners, owners keep pets, pets keep their visits.</text>
-<path d="M398,198 H454" fill="none" stroke="#4b5563" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<text x="426.0" y="189" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">creates</text>
-<path d="M223.0,168 V140 H1118.5 V168" fill="none" stroke="#4b5563" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<text x="644.0" y="132" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">creates</text>
-<path d="M834,198 H890" fill="none" stroke="#4b5563" stroke-width="1.4" marker-end="url(#open)"/>
-<text x="862.0" y="189" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">clinic</text>
-<path d="M1347,198 H1403" fill="none" stroke="#4b5563" stroke-width="1.4" marker-start="url(#dia)" marker-end="url(#open)"/>
-<text x="1375.0" y="189" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">owners</text>
-<text x="1397" y="216" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">0..*</text>
-<path d="M1597.0,418 V594" fill="none" stroke="#4b5563" stroke-width="1.4" marker-start="url(#dia)" marker-end="url(#open)"/>
-<text x="1607.0" y="510.0" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">pets</text>
-<text x="1607.0" y="586" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">0..*</text>
-<path d="M890,624 H834" fill="none" stroke="#4b5563" stroke-width="1.4" marker-start="url(#diaf)" marker-end="url(#open)"/>
-<text x="862.0" y="615" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">visits</text>
-<text x="840" y="642" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">0..*</text>
-<path d="M454,624 H398" fill="none" stroke="#4b5563" stroke-width="1.4" marker-end="url(#open)"/>
-<text x="426.0" y="615" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">type</text>
-<path d="M1118.5,1061.0 V1005" fill="none" stroke="#4b5563" stroke-width="1.4" marker-end="url(#tri)"/>
-<path d="M644.0,1117 V1061.0 H1597.0 V1117" fill="none" stroke="#4b5563" stroke-width="1.4"/>
-<path d="M1118.5,1117 V1061.0" fill="none" stroke="#4b5563" stroke-width="1.4"/>
-<text x="1130.5" y="1051.0" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280" font-style="italic">extends</text>
-<g>
-<rect x="48" y="168" width="350" height="106" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M48.75,214 V176 a7.25,7.25 0 0 1 7.25,-7.25 H390 a7.25,7.25 0 0 1 7.25,7.25 V214 Z" fill="#eef2f7"/>
-<line x1="48" y1="214" x2="398" y2="214" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="223.0" y="197" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Main</text>
-<text x="64" y="238" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ main(String[]) : void</text>
-<text x="382" y="238" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">static</text>
-<text x="64" y="259" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- addSampleData(Clinic) : void</text>
-<text x="382" y="259" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">static</text>
-</g>
-<g>
-<rect x="454" y="168" width="380" height="187" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M454.75,214 V176 a7.25,7.25 0 0 1 7.25,-7.25 H826 a7.25,7.25 0 0 1 7.25,7.25 V214 Z" fill="#eef2f7"/>
-<line x1="454" y1="214" x2="834" y2="214" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="644.0" y="197" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">ClinicConsole</text>
-<text x="470" y="238" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- clinic : Clinic</text>
-<text x="818" y="238" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="470" y="259" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- input : Scanner</text>
-<text x="818" y="259" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="454" y1="274" x2="834" y2="274" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="470" y="298" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ ClinicConsole(clinic, input)</text>
-<text x="470" y="319" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ run() : void</text>
-<text x="470" y="340" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#6b7280">one private method per menu option</text>
-</g>
-<g>
-<rect x="890" y="168" width="457" height="334" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M890.75,214 V176 a7.25,7.25 0 0 1 7.25,-7.25 H1339 a7.25,7.25 0 0 1 7.25,7.25 V214 Z" fill="#eef2f7"/>
-<line x1="890" y1="214" x2="1347" y2="214" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="1118.5" y="197" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Clinic</text>
-<text x="906" y="238" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- name : String</text>
-<text x="1331" y="238" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="259" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- owners : List&lt;Owner&gt;</text>
-<text x="1331" y="259" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="890" y1="274" x2="1347" y2="274" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="906" y="298" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Clinic(name)</text>
-<text x="906" y="319" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ addOwner(name, phone) : Owner</text>
-<text x="906" y="340" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ findOwner(name) : Owner</text>
-<text x="906" y="361" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ findPet(owner, petName) : Pet</text>
-<text x="906" y="382" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ registerPet(ownerName, pet) : void</text>
-<text x="906" y="403" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ recordVisit(owner, pet, type, month) : Visit</text>
-<text x="906" y="424" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getAllPets() : List&lt;Pet&gt;</text>
-<text x="906" y="445" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getPetsDueForCheckup(month) : List&lt;Pet&gt;</text>
-<text x="906" y="466" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getAllSounds() : List&lt;String&gt;</text>
-<text x="906" y="487" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getBill(ownerName) : double</text>
-</g>
-<g>
-<rect x="1403" y="168" width="388" height="250" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M1403.75,214 V176 a7.25,7.25 0 0 1 7.25,-7.25 H1783 a7.25,7.25 0 0 1 7.25,7.25 V214 Z" fill="#eef2f7"/>
-<line x1="1403" y1="214" x2="1791" y2="214" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="1597.0" y="197" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Owner</text>
-<text x="1419" y="238" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- name : String</text>
-<text x="1775" y="238" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="1419" y="259" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- phone : String</text>
-<text x="1775" y="259" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="1419" y="280" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- pets : List&lt;Pet&gt;</text>
-<text x="1775" y="280" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="1403" y1="295" x2="1791" y2="295" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="1419" y="319" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Owner(name, phone)</text>
-<text x="1419" y="340" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ addPet(Pet) : void</text>
-<text x="1419" y="361" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ findPet(name) : Pet</text>
-<text x="1419" y="382" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getBill() : double</text>
-<text x="1419" y="403" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getPets() : List&lt;Pet&gt;</text>
-</g>
-<g>
-<rect x="48" y="594" width="350" height="261" rx="8" fill="#ffffff" stroke="#d4a537" stroke-width="1.5"/>
-<path d="M48.75,654 V602 a7.25,7.25 0 0 1 7.25,-7.25 H390 a7.25,7.25 0 0 1 7.25,7.25 V654 Z" fill="#fef3c7"/>
-<line x1="48" y1="654" x2="398" y2="654" stroke="#d4a537" stroke-width="1.2"/>
-<text x="223.0" y="613" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#6b7280">«enumeration»</text>
-<text x="223.0" y="637" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">VisitType</text>
-<text x="64" y="678" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">CHECKUP(&quot;Check-up&quot;, 2000)</text>
-<text x="64" y="699" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">VACCINATION(&quot;Vaccination&quot;, 3000)</text>
-<text x="64" y="720" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">TREATMENT(&quot;Treatment&quot;, 5000)</text>
-<line x1="48" y1="735" x2="398" y2="735" stroke="#d4a537" stroke-width="1" opacity="0.6"/>
-<text x="64" y="759" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- label : String</text>
-<text x="382" y="759" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="64" y="780" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- price : double</text>
-<text x="382" y="780" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="48" y1="795" x2="398" y2="795" stroke="#d4a537" stroke-width="1" opacity="0.6"/>
-<text x="64" y="819" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getLabel() : String</text>
-<text x="64" y="840" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getPrice() : double</text>
-</g>
-<g>
-<rect x="454" y="594" width="380" height="229" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M454.75,640 V602 a7.25,7.25 0 0 1 7.25,-7.25 H826 a7.25,7.25 0 0 1 7.25,7.25 V640 Z" fill="#eef2f7"/>
-<line x1="454" y1="640" x2="834" y2="640" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="644.0" y="623" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Visit</text>
-<text x="470" y="664" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- type : VisitType</text>
-<text x="818" y="664" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="470" y="685" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- month : int</text>
-<text x="818" y="685" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="470" y="706" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- price : double</text>
-<text x="818" y="706" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="454" y1="721" x2="834" y2="721" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="470" y="745" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Visit(type, month, price)</text>
-<text x="470" y="766" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getType() : VisitType</text>
-<text x="470" y="787" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getMonth() : int</text>
-<text x="470" y="808" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getPrice() : double</text>
-</g>
-<g>
-<rect x="890" y="594" width="901" height="411" rx="8" fill="#ffffff" stroke="#8b7fd1" stroke-width="1.5"/>
-<path d="M890.75,654 V602 a7.25,7.25 0 0 1 7.25,-7.25 H1783 a7.25,7.25 0 0 1 7.25,7.25 V654 Z" fill="#ede9fe"/>
-<line x1="890" y1="654" x2="1791" y2="654" stroke="#8b7fd1" stroke-width="1.2"/>
-<text x="1340.5" y="613" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#6b7280">«abstract»</text>
-<text x="1340.5" y="637" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937" font-style="italic">Pet</text>
-<text x="906" y="678" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- lastNumberIssued : int</text>
-<text x="1775" y="678" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">static</text>
-<text x="906" y="699" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- id : String</text>
-<text x="1775" y="699" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="720" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- name : String</text>
-<text x="1775" y="720" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="741" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- age : int</text>
-<text x="1775" y="741" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="762" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- visits : List&lt;Visit&gt;</text>
-<text x="1775" y="762" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="890" y1="777" x2="1791" y2="777" stroke="#8b7fd1" stroke-width="1" opacity="0.6"/>
-<text x="906" y="801" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937"># Pet(name, age)</text>
-<text x="906" y="822" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937" font-style="italic">+ makeSound() : String</text>
-<text x="1775" y="822" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">abstract</text>
-<text x="906" y="843" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937" font-style="italic">+ getCheckupIntervalMonths() : int</text>
-<text x="1775" y="843" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">abstract</text>
-<text x="906" y="864" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937" font-style="italic">+ calculatePrice(VisitType) : double</text>
-<text x="1775" y="864" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">abstract</text>
-<text x="906" y="885" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ addVisit(VisitType, month) : Visit</text>
-<text x="1775" y="885" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="906" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ isCheckupDue(month) : boolean</text>
-<text x="1775" y="906" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="927" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getTotalCost() : double</text>
-<text x="1775" y="927" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<text x="906" y="948" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getVisits() : List&lt;Visit&gt;</text>
-<text x="906" y="969" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ equals(Object) : boolean</text>
-<text x="906" y="990" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ hashCode() : int</text>
-</g>
-<g>
-<rect x="454" y="1117" width="380" height="187" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M454.75,1163 V1125 a7.25,7.25 0 0 1 7.25,-7.25 H826 a7.25,7.25 0 0 1 7.25,7.25 V1163 Z" fill="#eef2f7"/>
-<line x1="454" y1="1163" x2="834" y2="1163" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="644.0" y="1146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Dog</text>
-<text x="470" y="1187" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- weight : double</text>
-<text x="818" y="1187" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="454" y1="1202" x2="834" y2="1202" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="470" y="1226" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Dog(name, age, weight)</text>
-<text x="470" y="1247" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ makeSound() : String</text>
-<text x="470" y="1268" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getCheckupIntervalMonths() : int</text>
-<text x="470" y="1289" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ calculatePrice(VisitType) : double</text>
-</g>
-<g>
-<rect x="890" y="1117" width="457" height="187" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M890.75,1163 V1125 a7.25,7.25 0 0 1 7.25,-7.25 H1339 a7.25,7.25 0 0 1 7.25,7.25 V1163 Z" fill="#eef2f7"/>
-<line x1="890" y1="1163" x2="1347" y2="1163" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="1118.5" y="1146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Cat</text>
-<text x="906" y="1187" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- indoor : boolean</text>
-<text x="1331" y="1187" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">final</text>
-<line x1="890" y1="1202" x2="1347" y2="1202" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="906" y="1226" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Cat(name, age, indoor)</text>
-<text x="906" y="1247" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ makeSound() : String</text>
-<text x="906" y="1268" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getCheckupIntervalMonths() : int</text>
-<text x="906" y="1289" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ calculatePrice(VisitType) : double</text>
-</g>
-<g>
-<rect x="1403" y="1117" width="388" height="208" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
-<path d="M1403.75,1163 V1125 a7.25,7.25 0 0 1 7.25,-7.25 H1783 a7.25,7.25 0 0 1 7.25,7.25 V1163 Z" fill="#eef2f7"/>
-<line x1="1403" y1="1163" x2="1791" y2="1163" stroke="#94a3b8" stroke-width="1.2"/>
-<text x="1597.0" y="1146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Rabbit</text>
-<text x="1419" y="1187" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- CHECKUP_MONTHS : int = 4</text>
-<text x="1775" y="1187" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">static final</text>
-<text x="1419" y="1208" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">- TREATMENT_SURCHARGE : double = 0.30</text>
-<text x="1775" y="1208" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9ca3af">static final</text>
-<line x1="1403" y1="1223" x2="1791" y2="1223" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
-<text x="1419" y="1247" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ Rabbit(name, age)</text>
-<text x="1419" y="1268" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ makeSound() : String</text>
-<text x="1419" y="1289" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ getCheckupIntervalMonths() : int</text>
-<text x="1419" y="1310" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#1f2937">+ calculatePrice(VisitType) : double</text>
-</g>
-<rect x="48" y="1117" width="350" height="324" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
-<text x="64" y="1147" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">How to read it</text>
-<path d="M64,1175 H120" fill="none" stroke="#4b5563" stroke-width="1.4" marker-end="url(#tri)"/>
-<text x="136" y="1179" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2937">extends (is a)</text>
-<path d="M64,1203 H120" fill="none" stroke="#4b5563" stroke-width="1.4" marker-start="url(#dia)" marker-end="url(#open)"/>
-<text x="136" y="1207" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2937">has a list of</text>
-<path d="M64,1231 H120" fill="none" stroke="#4b5563" stroke-width="1.4" marker-start="url(#diaf)" marker-end="url(#open)"/>
-<text x="136" y="1235" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2937">owns: lives inside it</text>
-<path d="M64,1259 H120" fill="none" stroke="#4b5563" stroke-width="1.4" marker-end="url(#open)"/>
-<text x="136" y="1263" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2937">refers to</text>
-<path d="M64,1287 H120" fill="none" stroke="#4b5563" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<text x="136" y="1291" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2937">creates</text>
-<line x1="64" y1="1309" x2="382" y2="1309" stroke="#e5e7eb"/>
-<text x="64" y="1331" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#1f2937">+  -  #</text>
-<text x="136" y="1331" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7280">public, private, protected</text>
-<text x="64" y="1351" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#1f2937">0..*</text>
-<text x="136" y="1351" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7280">zero or more</text>
-<text x="64" y="1371" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#1f2937" font-style="italic">italic</text>
-<text x="136" y="1371" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7280">abstract: each subclass writes its own</text>
-<text x="64" y="1391" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#1f2937">grey tag</text>
-<text x="136" y="1391" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7280">static, abstract or final</text>
-<text x="64" y="1411" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#1f2937"></text>
-<text x="136" y="1411" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b7280">simple getters such as getName() are left out</text>
+<rect width="1180" height="2244" fill="#ffffff"/>
+<text x="44" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1e293b" text-anchor="start">PawKAI</text>
+<text x="164" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="300" fill="#64748b" text-anchor="start">class diagram</text>
+<text x="44" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#64748b" text-anchor="start">The menu runs the clinic, the clinic keeps owners, owners keep pets, and pets keep their visits.</text>
+<rect x="20" y="130" width="1140" height="277" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="44" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="1.4">1 · START AND MENU</text>
+<rect x="20" y="447" width="1140" height="461" rx="18" fill="#f0fdfa" stroke="#99e3d6" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="44" y="475" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f766e" text-anchor="start" letter-spacing="1.4">2 · THE CLINIC&#x27;S RECORDS</text>
+<rect x="20" y="948" width="1140" height="1086" rx="18" fill="#faf7ff" stroke="#c4b5fd" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="44" y="976" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="start" letter-spacing="1.4">3 · PETS AND THEIR VISITS</text>
+<rect x="40" y="176" width="420" height="116" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M40,226 V188 Q40,176 52,176 H448 Q460,176 460,188 V226 Z" fill="#e2e8f0"/>
+<rect x="40" y="176" width="420" height="116" rx="12" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250.0" y="208" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#334155" text-anchor="middle">Main</text>
+<text x="58" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ main(String[]) : void</text>
+<text x="444" y="252" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#94a3b8" text-anchor="end">static</text>
+<text x="58" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- addSampleData(Clinic) : void</text>
+<text x="444" y="275" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#94a3b8" text-anchor="end">static</text>
+<rect x="720" y="176" width="420" height="205" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M720,226 V188 Q720,176 732,176 H1128 Q1140,176 1140,188 V226 Z" fill="#e2e8f0"/>
+<rect x="720" y="176" width="420" height="205" rx="12" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="930.0" y="208" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#334155" text-anchor="middle">ClinicConsole</text>
+<text x="738" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- clinic : Clinic</text>
+<text x="738" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- input : Scanner</text>
+<line x1="721" y1="292" x2="1139" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+<text x="738" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ ClinicConsole(clinic, input)</text>
+<text x="738" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ run() : void</text>
+<text x="738" y="364" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#64748b" text-anchor="start" font-style="italic">one private method per menu option</text>
+<rect x="40" y="493" width="580" height="389" rx="12" fill="#ffffff" stroke="#99e3d6" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M40,543 V505 Q40,493 52,493 H608 Q620,493 620,505 V543 Z" fill="#ccfbf1"/>
+<rect x="40" y="493" width="580" height="389" rx="12" fill="none" stroke="#99e3d6" stroke-width="1.5"/>
+<text x="330.0" y="525" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Clinic</text>
+<text x="58" y="569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- name : String</text>
+<text x="58" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- owners : List&lt;Owner&gt;</text>
+<line x1="41" y1="609" x2="619" y2="609" stroke="#99e3d6" stroke-width="1"/>
+<text x="58" y="635" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Clinic(name)</text>
+<text x="58" y="658" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ addOwner(name, phone) : Owner</text>
+<text x="58" y="681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ hasOwner(name) : boolean</text>
+<text x="58" y="704" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ findOwner(name) : Owner</text>
+<text x="58" y="727" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ findPet(owner, petName) : Pet</text>
+<text x="58" y="750" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ registerPet(ownerName, pet) : void</text>
+<text x="58" y="773" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ recordVisit(ownerName, petName, type, month) : Visit</text>
+<text x="58" y="796" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getAllPets() : List&lt;Pet&gt;</text>
+<text x="58" y="819" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getPetsDueForCheckup(month) : List&lt;Pet&gt;</text>
+<text x="58" y="842" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getAllSounds() : List&lt;String&gt;</text>
+<text x="58" y="865" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getBill(ownerName) : double</text>
+<rect x="740" y="493" width="400" height="274" rx="12" fill="#ffffff" stroke="#99e3d6" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M740,543 V505 Q740,493 752,493 H1128 Q1140,493 1140,505 V543 Z" fill="#ccfbf1"/>
+<rect x="740" y="493" width="400" height="274" rx="12" fill="none" stroke="#99e3d6" stroke-width="1.5"/>
+<text x="940.0" y="525" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Owner</text>
+<text x="758" y="569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- name : String</text>
+<text x="758" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- phone : String</text>
+<text x="758" y="615" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- pets : List&lt;Pet&gt;</text>
+<line x1="741" y1="632" x2="1139" y2="632" stroke="#99e3d6" stroke-width="1"/>
+<text x="758" y="658" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Owner(name, phone)</text>
+<text x="758" y="681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ addPet(Pet) : void</text>
+<text x="758" y="704" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ findPet(name) : Pet</text>
+<text x="758" y="727" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getBill() : double</text>
+<text x="758" y="750" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getPets() : List&lt;Pet&gt;</text>
+<rect x="40" y="994" width="620" height="585" rx="12" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M40,1044 V1006 Q40,994 52,994 H648 Q660,994 660,1006 V1044 Z" fill="#ede9fe"/>
+<rect x="40" y="994" width="620" height="585" rx="12" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="350.0" y="1013" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6d28d9" text-anchor="middle" letter-spacing="0.5">«abstract»</text>
+<text x="350.0" y="1033" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#6d28d9" text-anchor="middle" font-style="italic">Pet</text>
+<text x="58" y="1070" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- lastNumberIssued : int</text>
+<text x="644" y="1070" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#94a3b8" text-anchor="end">static</text>
+<text x="58" y="1093" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- id : String</text>
+<text x="58" y="1116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- name : String</text>
+<text x="58" y="1139" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- age : int</text>
+<text x="58" y="1162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- visits : List&lt;Visit&gt;</text>
+<line x1="41" y1="1179" x2="659" y2="1179" stroke="#c4b5fd" stroke-width="1"/>
+<text x="58" y="1205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start"># Pet(name, age)</text>
+<text x="644" y="1205" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#94a3b8" text-anchor="end">only subclasses build a pet</text>
+<text x="66" y="1232" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#e11d48" text-anchor="start" letter-spacing="0.8">MUST WRITE · abstract</text>
+<text x="66" y="1254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start" font-style="italic">+ makeSound() : String</text>
+<text x="66" y="1277" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start" font-style="italic">+ getCheckupIntervalMonths() : int</text>
+<rect x="52" y="1221" width="4" height="63" rx="2" fill="#e11d48"/>
+<text x="66" y="1304" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#16a34a" text-anchor="start" letter-spacing="0.8">MAY OVERRIDE · hook</text>
+<text x="66" y="1326" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start"># surchargeFor(VisitType) : double</text>
+<text x="644" y="1326" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#94a3b8" text-anchor="end">0 by default</text>
+<rect x="52" y="1293" width="4" height="40" rx="2" fill="#16a34a"/>
+<text x="66" y="1353" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.8">SAME FOR EVERY PET · final</text>
+<text x="66" y="1375" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ calculatePrice(VisitType) : double</text>
+<text x="66" y="1398" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ addVisit(VisitType, month) : Visit</text>
+<text x="66" y="1421" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ isCheckupDue(month) : boolean</text>
+<text x="66" y="1444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getTotalCost() : double</text>
+<rect x="52" y="1342" width="4" height="109" rx="2" fill="#475569"/>
+<text x="66" y="1471" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#94a3b8" text-anchor="start" letter-spacing="0.8">SHARED</text>
+<text x="66" y="1493" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getVisits() : List&lt;Visit&gt;</text>
+<text x="66" y="1516" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ equals(Object) : boolean</text>
+<text x="66" y="1539" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ hashCode() : int</text>
+<text x="66" y="1562" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ toString() : String</text>
+<rect x="52" y="1460" width="4" height="109" rx="2" fill="#94a3b8"/>
+<rect x="780" y="994" width="360" height="274" rx="12" fill="#ffffff" stroke="#a9c7fb" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M780,1044 V1006 Q780,994 792,994 H1128 Q1140,994 1140,1006 V1044 Z" fill="#dbeafe"/>
+<rect x="780" y="994" width="360" height="274" rx="12" fill="none" stroke="#a9c7fb" stroke-width="1.5"/>
+<text x="960.0" y="1026" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1d4ed8" text-anchor="middle">Visit</text>
+<text x="798" y="1070" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- type : VisitType</text>
+<text x="798" y="1093" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- month : int</text>
+<text x="798" y="1116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- price : double</text>
+<line x1="781" y1="1133" x2="1139" y2="1133" stroke="#a9c7fb" stroke-width="1"/>
+<text x="798" y="1159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Visit(type, month, price)</text>
+<text x="798" y="1182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getType() : VisitType</text>
+<text x="798" y="1205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getMonth() : int</text>
+<text x="798" y="1228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getPrice() : double</text>
+<text x="798" y="1251" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ toString() : String</text>
+<rect x="780" y="1338" width="360" height="271" rx="12" fill="#ffffff" stroke="#f5cf7a" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M780,1388 V1350 Q780,1338 792,1338 H1128 Q1140,1338 1140,1350 V1388 Z" fill="#fef3c7"/>
+<rect x="780" y="1338" width="360" height="271" rx="12" fill="none" stroke="#f5cf7a" stroke-width="1.5"/>
+<text x="960.0" y="1357" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#b45309" text-anchor="middle" letter-spacing="0.5">«enumeration»</text>
+<text x="960.0" y="1377" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle">VisitType</text>
+<text x="798" y="1414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">CHECKUP(&quot;Check-up&quot;, 2000)</text>
+<text x="798" y="1437" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">VACCINATION(&quot;Vaccination&quot;, 3000)</text>
+<text x="798" y="1460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">TREATMENT(&quot;Treatment&quot;, 5000)</text>
+<line x1="781" y1="1477" x2="1139" y2="1477" stroke="#f5cf7a" stroke-width="1"/>
+<text x="798" y="1503" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- label : String</text>
+<text x="798" y="1526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- price : double</text>
+<line x1="781" y1="1543" x2="1139" y2="1543" stroke="#f5cf7a" stroke-width="1"/>
+<text x="798" y="1569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getLabel() : String</text>
+<text x="798" y="1592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getPrice() : double</text>
+<rect x="40" y="1705" width="350" height="299" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M40,1755 V1717 Q40,1705 52,1705 H378 Q390,1705 390,1717 V1755 Z" fill="#f5f3ff"/>
+<rect x="40" y="1705" width="350" height="299" rx="12" fill="none" stroke="#ddd6fe" stroke-width="1.5"/>
+<text x="215.0" y="1737" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#6d28d9" text-anchor="middle">Dog</text>
+<text x="58" y="1781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- weight : double</text>
+<line x1="41" y1="1798" x2="389" y2="1798" stroke="#ddd6fe" stroke-width="1"/>
+<text x="58" y="1824" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Dog(name, age, weight)</text>
+<text x="58" y="1847" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ makeSound() : String</text>
+<text x="58" y="1870" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getCheckupIntervalMonths() : int</text>
+<text x="58" y="1893" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start"># surchargeFor(VisitType) : double</text>
+<line x1="41" y1="1910" x2="389" y2="1910" stroke="#ddd6fe" stroke-width="1"/>
+<path d="M41,1910 H389 V1992 Q389,2003 378,2003 H52 Q41,2003 41,1992 Z" fill="#faf7ff"/>
+<text x="58" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">SOUND</text>
+<text x="144" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">&quot;Ham ham!&quot;</text>
+<text x="58" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">CHECK-UP</text>
+<text x="144" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">6 months if older than 7, else 12</text>
+<text x="58" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">PRICE</text>
+<text x="144" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">+20% if heavier than 25 kg</text>
+<rect x="415" y="1705" width="350" height="299" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M415,1755 V1717 Q415,1705 427,1705 H753 Q765,1705 765,1717 V1755 Z" fill="#f5f3ff"/>
+<rect x="415" y="1705" width="350" height="299" rx="12" fill="none" stroke="#ddd6fe" stroke-width="1.5"/>
+<text x="590.0" y="1737" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#6d28d9" text-anchor="middle">Cat</text>
+<text x="433" y="1781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">- indoor : boolean</text>
+<line x1="416" y1="1798" x2="764" y2="1798" stroke="#ddd6fe" stroke-width="1"/>
+<text x="433" y="1824" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Cat(name, age, indoor)</text>
+<text x="433" y="1847" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ makeSound() : String</text>
+<text x="433" y="1870" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getCheckupIntervalMonths() : int</text>
+<text x="433" y="1893" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start"># surchargeFor(VisitType) : double</text>
+<line x1="416" y1="1910" x2="764" y2="1910" stroke="#ddd6fe" stroke-width="1"/>
+<path d="M416,1910 H764 V1992 Q764,2003 753,2003 H427 Q416,2003 416,1992 Z" fill="#faf7ff"/>
+<text x="433" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">SOUND</text>
+<text x="519" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">&quot;Meow!&quot;</text>
+<text x="433" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">CHECK-UP</text>
+<text x="519" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">12 months indoors, 6 outdoors</text>
+<text x="433" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">PRICE</text>
+<text x="519" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">+10% if it lives outdoors</text>
+<rect x="790" y="1705" width="350" height="299" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M790,1755 V1717 Q790,1705 802,1705 H1128 Q1140,1705 1140,1717 V1755 Z" fill="#f5f3ff"/>
+<rect x="790" y="1705" width="350" height="299" rx="12" fill="none" stroke="#ddd6fe" stroke-width="1.5"/>
+<text x="965.0" y="1737" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#6d28d9" text-anchor="middle">Rabbit</text>
+<text x="808" y="1781" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#64748b" text-anchor="start" font-style="italic">no fields of its own</text>
+<line x1="791" y1="1798" x2="1139" y2="1798" stroke="#ddd6fe" stroke-width="1"/>
+<text x="808" y="1824" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ Rabbit(name, age)</text>
+<text x="808" y="1847" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ makeSound() : String</text>
+<text x="808" y="1870" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start">+ getCheckupIntervalMonths() : int</text>
+<text x="808" y="1893" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="start"># surchargeFor(VisitType) : double</text>
+<line x1="791" y1="1910" x2="1139" y2="1910" stroke="#ddd6fe" stroke-width="1"/>
+<path d="M791,1910 H1139 V1992 Q1139,2003 1128,2003 H802 Q791,2003 791,1992 Z" fill="#faf7ff"/>
+<text x="808" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">SOUND</text>
+<text x="894" y="1936" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">&quot;Squeak squeak!&quot;</text>
+<text x="808" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">CHECK-UP</text>
+<text x="894" y="1962" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">every 4 months</text>
+<text x="808" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="0.6">PRICE</text>
+<text x="894" y="1988" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1e293b" text-anchor="start">+30% for a treatment</text>
+<path d="M460,201 H720" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="558.5" y="170" width="63" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="590.0" y="185" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">creates</text>
+<path d="M250,292 V493" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="218.5" y="339.5" width="63" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="250.0" y="354.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">creates</text>
+<path d="M930,381 V427 H460 V493" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#open)"/>
+<rect x="667.0" y="417" width="56" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="695.0" y="432" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">clinic</text>
+<path d="M620,518 H740" fill="none" stroke="#475569" stroke-width="1.6" marker-start="url(#dia)" marker-end="url(#open)"/>
+<rect x="652.0" y="485" width="56" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="680.0" y="500" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">owners</text>
+<text x="734" y="539" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#475569" text-anchor="end">0..*</text>
+<path d="M940,767 V928 H350 V994" fill="none" stroke="#475569" stroke-width="1.6" marker-start="url(#dia)" marker-end="url(#open)"/>
+<rect x="624.0" y="918" width="42" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="645.0" y="933" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">pets</text>
+<text x="362" y="986" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">0..*</text>
+<path d="M660,1019 H780" fill="none" stroke="#475569" stroke-width="1.6" marker-start="url(#diaf)" marker-end="url(#open)"/>
+<rect x="692.0" y="986" width="56" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="720.0" y="1001" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">visits</text>
+<text x="774" y="1040" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#475569" text-anchor="end">0..*</text>
+<path d="M960,1268 V1338" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#open)"/>
+<rect x="939.0" y="1293.0" width="42" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="960.0" y="1308.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">type</text>
+<path d="M215.0,1705 V1661" fill="none" stroke="#475569" stroke-width="1.6"/>
+<path d="M590.0,1705 V1661" fill="none" stroke="#475569" stroke-width="1.6"/>
+<path d="M965.0,1705 V1661" fill="none" stroke="#475569" stroke-width="1.6"/>
+<path d="M215.0,1661 H965.0" fill="none" stroke="#475569" stroke-width="1.6"/>
+<path d="M350,1661 V1579" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#tri)"/>
+<rect x="378.5" y="1633" width="63" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="410.0" y="1648" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-style="italic">extends</text>
+<rect x="20" y="2064" width="1140" height="132" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="44" y="2094" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="start" letter-spacing="1.4">HOW TO READ IT</text>
+<path d="M48,2126 H108" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#tri)"/>
+<text x="120" y="2131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">extends (is a)</text>
+<path d="M258.8,2126 H318.8" fill="none" stroke="#475569" stroke-width="1.6" marker-start="url(#dia)" marker-end="url(#open)"/>
+<text x="330.8" y="2131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">has a list of</text>
+<path d="M462.40000000000003,2126 H522.4000000000001" fill="none" stroke="#475569" stroke-width="1.6" marker-start="url(#diaf)" marker-end="url(#open)"/>
+<text x="534.4000000000001" y="2131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">owns, lives inside it</text>
+<path d="M723.6000000000001,2126 H783.6000000000001" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#open)"/>
+<text x="795.6000000000001" y="2131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">refers to</text>
+<path d="M898.4000000000001,2126 H958.4000000000001" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<text x="970.4000000000001" y="2131" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">creates</text>
+<rect x="44" y="2152" width="4" height="20" rx="2" fill="#e11d48"/>
+<text x="58" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">must write</text>
+<rect x="166.0" y="2152" width="4" height="20" rx="2" fill="#16a34a"/>
+<text x="180.0" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">may override</text>
+<rect x="302.4" y="2152" width="4" height="20" rx="2" fill="#475569"/>
+<text x="316.4" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start">same for every pet</text>
+<text x="502.0" y="2167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">+</text>
+<text x="516.5" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">public</text>
+<text x="582.5" y="2167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">-</text>
+<text x="597.0" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">private</text>
+<text x="670.0" y="2167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">#</text>
+<text x="684.5" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">protected</text>
+<text x="771.5" y="2167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">0..*</text>
+<text x="811.5" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">zero or more</text>
+<text x="919.5" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1e293b" text-anchor="start" font-style="italic">italic</text>
+<text x="963.5" y="2167" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">abstract</text>
+<text x="44" y="2188" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="1" font-weight="normal" fill="#1e293b" text-anchor="start"></text>
+<text x="44" y="2218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#64748b" text-anchor="start" font-style="italic">Every field is final except lastNumberIssued. Simple getters such as getName() and the subclasses&#x27; constants are left out.</text>
 </svg>
