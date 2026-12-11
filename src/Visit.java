@@ -24,6 +24,6 @@ public class Visit {
 	
 	@Override
 	public String toString() {
-		return type + " in month " + month + " - " + price + " lek";
+		return type + " in month " + month + " - " + String.format("%.2f", price) + " lek";
 	}
 }
