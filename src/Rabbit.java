@@ -20,13 +20,12 @@ public class Rabbit extends Pet {
         return CHECKUP_MONTHS;
     }
  
-    /** The base price, plus 30% if the visit is a treatment. */
+    /** 30% more if the visit is a treatment, otherwise nothing extra. */
     @Override
-    public double calculatePrice(VisitType type) {
-        double price = type.getPrice();
+    protected double surchargeFor(VisitType type) {
         if (type == VisitType.TREATMENT) {
-            price = price * (1 + TREATMENT_SURCHARGE);
+            return TREATMENT_SURCHARGE;
         }
-        return price;
+        return 0;
     }
 }

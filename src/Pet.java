@@ -37,8 +37,9 @@ public abstract class Pet {
     /**
      * The price of one visit of the given type for this animal:
      * the base price of the type, plus the surcharge this animal adds.
+     * Final: every animal prices a visit with the same steps and changes only surchargeFor.
      */
-    public double calculatePrice(VisitType type) {
+    public final double calculatePrice(VisitType type) {
         return type.getPrice() * (1 + surchargeFor(type));
     }
 
