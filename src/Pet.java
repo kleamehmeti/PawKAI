@@ -34,8 +34,21 @@ public abstract class Pet {
     /** How many months may pass between two check-ups. */
     public abstract int getCheckupIntervalMonths();
 
-    /** The price of one visit of the given type for this animal. */
-    public abstract double calculatePrice(VisitType type);
+    /**
+     * The price of one visit of the given type for this animal:
+     * the base price of the type, plus the surcharge this animal adds.
+     */
+    public double calculatePrice(VisitType type) {
+        return type.getPrice() * (1 + surchargeFor(type));
+    }
+
+    /**
+     * Hook: the extra share this animal pays for a visit of the given type,
+     * for example 0.20 for 20% more. No surcharge unless a subclass says otherwise.
+     */
+    protected double surchargeFor(VisitType type) {
+        return 0;
+    }
 
     /**
      * Creates a visit priced with calculatePrice(type), adds it to the list and returns it.

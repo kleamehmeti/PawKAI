@@ -32,13 +32,12 @@ public class Dog extends Pet {
         return YOUNG_DOG_CHECKUP_MONTHS;
     }
 
-    /** The base price, plus 20% if the dog weighs more than 25 kg. */
+    /** 20% more if the dog weighs more than 25 kg, otherwise nothing extra. */
     @Override
-    public double calculatePrice(VisitType type) {
-        double price = type.getPrice();
+    protected double surchargeFor(VisitType type) {
         if (weight > LARGE_DOG_KG) {
-            price = price * (1 + LARGE_DOG_SURCHARGE);
+            return LARGE_DOG_SURCHARGE;
         }
-        return price;
+        return 0;
     }
 }
