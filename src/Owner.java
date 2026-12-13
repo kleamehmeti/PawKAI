@@ -8,7 +8,10 @@ public class Owner {
 	
 	public Owner(String name, String phone) {
 		if (name == null || name.isBlank()) {
-			throw new IllegalArgumentException("Emri nuk mund te jete bosh.");
+			throw new IllegalArgumentException("Name is required.");
+		}
+		if (phone == null) {
+			throw new IllegalArgumentException("Phone number is required.");
 		}
 		this.name = name;
 		this.phone = phone;
@@ -27,7 +30,7 @@ public class Owner {
 				return pet;
 			}
 		}
-		throw new IllegalArgumentException("Kafsha nuk u gjet: " + petName);
+		throw new IllegalArgumentException("No pet called: " + petName);
 	}
 	
 	public double getBill() {
