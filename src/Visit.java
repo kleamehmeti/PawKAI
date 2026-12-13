@@ -5,6 +5,15 @@ public class Visit {
 	private final double price;
 	
 	public Visit(VisitType type, int month, double price) {
+		if (type == null) {
+			throw new IllegalArgumentException("Visit type cannot be null.");
+		}
+		if (month < 1) {
+			throw new IllegalArgumentException("Month must be at least 1.");
+		}
+		if (price < 0) {
+			throw new IllegalArgumentException("Price cannot be negative.");
+		}
 		this.type = type;
 		this.month = month;
 		this.price = price;
