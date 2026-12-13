@@ -15,6 +15,9 @@ public class Owner {
 	}
 	
 	public void addPet(Pet pet) {
+		if (pet == null) {
+			throw new IllegalArgumentException("Pet cannot be null.");
+		}
 		pets.add(pet);
 	}
 	
