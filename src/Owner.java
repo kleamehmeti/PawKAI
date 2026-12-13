@@ -25,6 +25,9 @@ public class Owner {
 	}
 	
 	public Pet findPet(String petName) {
+		if (petName == null) {
+			throw new IllegalArgumentException("The pet name is required.");
+		}
 		for (Pet pet : pets) {
 			if (pet.getName().equalsIgnoreCase(petName)) {
 				return pet;
