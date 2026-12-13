@@ -56,7 +56,6 @@ each one is.
 
 Requirements: a JDK.
 
-<!-- Adjust the source folder and the main class name if they differ in the repository. -->
 ```bash
 git clone https://github.com/kleamehmeti/PawKAI.git
 ```
@@ -82,6 +81,8 @@ The program opens a menu with these actions:
 | 3 | Show the pets due for a check-up |
 | 4 | Show an owner's bill |
 | 5 | Show all pets, each with its own sound |
+| 0 | Quit |
+
 
 ## Roadmap
 
