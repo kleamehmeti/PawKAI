@@ -53,6 +53,15 @@ public class Clinic {
         return null;
     }
 
+    /** Si findOwner, por hedh një gabim të qartë kur pronari nuk ekziston. */
+    private Owner requireOwner(String ownerName) {
+        Owner owner = findOwner(ownerName);
+        if (owner == null) {
+            throw new IllegalArgumentException("No owner called " + ownerName + ".");
+        }
+        return owner;
+    }
+
     /** Gjen një kafshë të pronarit sipas emrit. Kthen null nëse nuk e gjen. */
     public Pet findPet(Owner owner, String petName) {
         for (Pet pet : owner.getPets()) {
@@ -73,12 +82,12 @@ public class Clinic {
         if (pet == null) {
             throw new IllegalArgumentException("The pet is required.");
         }
-        findOwner(ownerName).addPet(pet);
+        requireOwner(ownerName).addPet(pet);
     }
 
     /** Regjistron një vizitë për kafshën e një pronari dhe e kthen atë, me çmimin të llogaritur. */
     public Visit recordVisit(String ownerName, String petName, VisitType type, int month) {
-        Pet pet = findOwner(ownerName).findPet(petName);
+        Pet pet = requireOwner(ownerName).findPet(petName);
         return pet.addVisit(type, month);
     }
 
@@ -113,6 +122,6 @@ public class Clinic {
 
     /** Fatura e pronarit: shuma e të gjitha vizitave të të gjitha kafshëve të tij. */
     public double getBill(String ownerName) {
-        return findOwner(ownerName).getBill();
+        return requireOwner(ownerName).getBill();
     }
 }

@@ -8,18 +8,24 @@ public class Owner {
 	
 	public Owner(String name, String phone) {
 		if (name == null || name.isBlank()) {
-			throw new IllegalArgumentException("Name is required.");
+			throw new IllegalArgumentException("The owner's name cannot be empty.");
 		}
-		if (phone == null) {
-			throw new IllegalArgumentException("Phone number is required.");
+		if (phone == null || phone.isBlank()) {
+			throw new IllegalArgumentException("The owner's phone cannot be empty.");
 		}
 		this.name = name;
 		this.phone = phone;
 	}
 	
+	/** Adds a pet. Refuses a second pet with the same name, because pets are found by name. */
 	public void addPet(Pet pet) {
 		if (pet == null) {
-			throw new IllegalArgumentException("Pet cannot be null.");
+			throw new IllegalArgumentException("The pet is required.");
+		}
+		for (Pet existing : pets) {
+			if (existing.getName().equalsIgnoreCase(pet.getName())) {
+				throw new IllegalArgumentException(name + " already has a pet called " + pet.getName() + ".");
+			}
 		}
 		pets.add(pet);
 	}
@@ -33,7 +39,7 @@ public class Owner {
 				return pet;
 			}
 		}
-		throw new IllegalArgumentException("No pet called: " + petName);
+		throw new IllegalArgumentException("Pet not found: " + petName);
 	}
 	
 	public double getBill() {

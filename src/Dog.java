@@ -12,8 +12,8 @@ public class Dog extends Pet {
 
     public Dog(String name, int age, double weight) {
         super(name, age);
-        if (weight <= 0) {
-            throw new IllegalArgumentException("The dog's weight must be greater than 0: " + weight);
+        if (!Double.isFinite(weight) || weight <= 0) {
+            throw new IllegalArgumentException("The dog's weight must be a number greater than 0: " + weight);
         }
         this.weight = weight;
     }
