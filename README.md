@@ -1,12 +1,22 @@
-# PawKAI
+<h1 align="center">PawKAI</h1>
 
-**PawKAI** is a console program for a veterinary clinic. It keeps track of owners, their
-pets and every visit, shows which pets are due for a check-up and calculates each owner's
-bill.
+<p align="center">
+A console program for a veterinary clinic:<br>
+owners, their pets, every visit, and the bill at the end.
+</p>
 
-It is built for the clinic staff, who need to register owners and pets, record visits, see
-which pets are due for a check-up and give an owner their bill. The project covers classes
-and objects, encapsulation, inheritance with an abstract class, polymorphism and enums.
+<p align="center">
+<a href="#see-it-run">See it run</a> ·
+<a href="#running">Run it yourself</a> ·
+<a href="#classes">Classes</a> ·
+<a href="#design-decisions">Design decisions</a> ·
+<a href="#team">Team</a>
+</p>
+
+---
+
+PawKAI is built for the clinic staff, who need to register owners and pets, record visits, see
+which pets are due for a check-up and give an owner their bill.
 
 ## See it run
 
@@ -43,53 +53,25 @@ Total for Ada Lovelace: 8900.00 lek
 | **5** | Show all pets, each with its own sound |
 | **0** | Quit |
 
-## What it does
+## Meet the pets
 
-- **Owners and pets:** each owner has contact details and a list of pets. Only the owner changes that list.
-- **Three kinds of pet:** dogs (with a weight), cats (indoor or outdoor) and rabbits.
-- **Visits:** each visit records its type, the month it happened and the price charged.
-- **Visit types:** `CHECKUP`, `VACCINATION` and `TREATMENT`, each with a label for people and its base price (2000, 3000 and 5000 lek).
-- **Pricing:** dogs over 25 kg pay 20% more, a cat's price depends on whether it lives indoors, and rabbits pay extra for treatments.
-- **Check-ups:** dogs older than 7 need one every 6 months instead of every 12; outdoor cats and rabbits are due for check-ups more often.
-- **Bills:** an owner's bill adds up every visit across all of their pets.
+Each animal answers the same three questions in its own way:
 
-## Classes
-
-| Class | Responsibility |
-|---|---|
-| `Main` | Starts the program: creates the clinic, adds sample data and opens the menu. |
-| `ClinicConsole` | The menu. The only class that reads what the user types and prints answers. |
-| `Clinic` | Keeps all registered owners and loops over a list of `Pet`, for example to find the pets due for a check-up or to let each pet make its sound. |
-| `Owner` | Holds an owner's contact details and their pets, and adds up their bill. |
-| `Pet` | Abstract class that gives every pet its own id (P-1001, P-1002, ...), holds its visits and declares the methods each animal does its own way. Its visit list can be read from outside but not changed. |
-| `Dog` | A pet with a weight. Dogs over 25 kg pay 20% more, and dogs older than 7 need a check-up every 6 months instead of every 12. |
-| `Cat` | A pet that is indoor or outdoor. Outdoor cats need check-ups more often. |
-| `Rabbit` | A pet with frequent check-ups whose treatments cost extra. |
-| `Visit` | Records one visit: its type, the month it happened and the price charged. |
-| `VisitType` | Enum of the kinds of visit the clinic offers, each with a label for people and its base price. |
-
-### Class diagram
-
-[![PawKAI class diagram](media/pawkai-class-diagram.svg)](media/pawkai-class-diagram.svg)
-
-*Click the diagram to open it at full size.*
-
-### Polymorphism
-
-`Pet` declares three methods that each subclass does its own way:
-
-| Method | Dog | Cat | Rabbit |
+| | Dog | Cat | Rabbit |
 |---|---|---|---|
-| `makeSound()` | barks | meows | squeaks |
-| `getCheckupIntervalMonths()` | 6 months if older than 7, otherwise 12 | depends on whether it lives indoors | frequent |
-| `calculatePrice(VisitType type)` | 20% more if over 25 kg | depends on whether it lives indoors | extra for treatments |
+| **Sound** | Ham ham! | Meow! | Squeak squeak! |
+| **Check-up every** | 12 months, or 6 if older than 7 | 12 months indoors, 6 outdoors | 4 months |
+| **Pays extra** | 20% if over 25 kg | 10% if it lives outdoors | 30% for treatments |
 
-`Clinic` loops over a list of `Pet` and calls these methods without knowing which animal
-each one is.
+The extra is added to the base price of the visit:
+
+| Visit | Check-up | Vaccination | Treatment |
+|---|---|---|---|
+| **Base price** | 2000 lek | 3000 lek | 5000 lek |
 
 ## Running
 
-Requirements: a JDK.
+You need a JDK, version 14 or newer.
 
 ```bash
 git clone https://github.com/kleamehmeti/PawKAI.git
@@ -107,29 +89,65 @@ javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
-## Roadmap
+## Classes
 
-Sprint 2 will turn this version into the finished program:
+| Class | Responsibility |
+|---|---|
+| `Main` | Starts the program: creates the clinic, adds sample data and opens the menu. |
+| `ClinicConsole` | The menu. The only class that reads what the user types and prints answers. |
+| `Clinic` | Keeps all registered owners and loops over their pets, for example to find the ones due for a check-up. |
+| `Owner` | Holds an owner's contact details and their pets, and adds up their bill. |
+| `Pet` | Abstract class with everything the animals share: an id (P-1001, P-1002, ...), the visits and the steps of pricing. |
+| `Dog`, `Cat`, `Rabbit` | The three kinds of pet. Each has its own sound, check-up interval and surcharge. |
+| `Visit` | Records one visit: its type, the month it happened and the price charged. |
+| `VisitType` | Enum of the kinds of visit, each with a label for people and its base price. |
 
-- real dates instead of month numbers;
-- saving the data to a file;
-- tests for when check-ups fall due;
-- a window that shows the day's appointments.
+### Class diagram
+
+[![PawKAI class diagram](pawkai-class-diagram.svg)](pawkai-class-diagram.svg)
+
+*Click the diagram to open it at full size.*
+
+## Design decisions
+
+**Why is `Pet` abstract?**
+Nobody brings "just a pet" to the clinic. It is always a dog, a cat or a rabbit, so `Pet` holds
+what they share and can never be created on its own.
+
+**Why is `calculatePrice` final?**
+Every visit is priced with the same steps: the base price plus a surcharge. A subclass can change
+the surcharge, but it cannot skip or rewrite the steps.
+
+**Why does `Owner` hold pets instead of inheriting from `Pet`?**
+An owner is not a kind of pet. An owner *has* pets, and can have many, so `Owner` keeps a list of
+them and is the only class that changes it.
+
+**Why does only `ClinicConsole` print?**
+The rules stay apart from the screen. In Sprint 2 we can add a window without touching the
+classes that hold the rules.
+
+### Three kinds of method in `Pet`
+
+| Kind | What it means | Methods |
+|---|---|---|
+| `abstract` | Every subclass must write it | `makeSound`, `getCheckupIntervalMonths` |
+| Hook | Has a default that a subclass may override | `surchargeFor` (0 unless overridden) |
+| `final` | The same for every pet | `calculatePrice`, `addVisit`, `isCheckupDue`, `getTotalCost` |
+
+`Clinic` loops over a list of `Pet` and calls `makeSound` and `isCheckupDue` without knowing which
+animal each one is.
 
 ## Use of AI
 
-We use AI tools throughout the project to help improve our documentation. Every AI-assisted change is reviewed and edited by the team before it's committed.
+We used AI tools during the project. We reviewed every change, and each of us can explain the whole
+program.
 
-## Authors
+## Team
 
-- [Klea Mehmeti](https://github.com/kleamehmeti)
-- [Ilari Xhoxha](https://github.com/ilarixhoxha)
-- [Adelajda Muzhaqi](https://github.com/adelajda-muzhaqi)
+Each member built one pet class and two other parts first.
 
-## Team and responsibilities
-
-Each member builds one pet class and two other parts first.
-
-| | Klea Mehmeti | Ilari Xhoxha | Adelajda Muzhaqi |
-|---|---|---|---|
-| **Builds first** | `Pet`, `Dog`, `VisitType` | `Cat`, `Visit`, `Owner` | `Rabbit`, `Clinic`, the console menu |
+| Member | Built first |
+|---|---|
+| [Klea Mehmeti](https://github.com/kleamehmeti) | `Pet`, `Dog`, `VisitType` |
+| [Ilari Xhoxha](https://github.com/ilarixhoxha) | `Cat`, `Visit`, `Owner` |
+| [Adelajda Muzhaqi](https://github.com/adelajda-muzhaqi) | `Rabbit`, `Clinic`, the console menu |
