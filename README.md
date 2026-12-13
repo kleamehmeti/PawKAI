@@ -70,7 +70,7 @@ Total for Ada Lovelace: 8900.00 lek
 
 ### Class diagram
 
-[![PawKAI class diagram](pawkai-class-diagram.svg)](pawkai-class-diagram.svg)
+[![PawKAI class diagram](media/pawkai-class-diagram.svg)](media/pawkai-class-diagram.svg)
 
 *Click the diagram to open it at full size.*
 
