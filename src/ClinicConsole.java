@@ -59,6 +59,10 @@ public class ClinicConsole {
         String phone = "";
         if (newOwner) {
             phone = ask("Owner's phone: ");
+            if (phone.isEmpty()) {
+                System.out.println("The phone cannot be empty.");
+                return;
+            }
         }
 
         Pet pet = askForNewPet();
@@ -68,6 +72,9 @@ public class ClinicConsole {
 
         if (newOwner) {
             clinic.addOwner(ownerName, phone);
+        } else if (clinic.findPet(clinic.findOwner(ownerName), pet.getName()) != null) {
+            System.out.println(ownerName + " already has a pet called " + pet.getName() + ".");
+            return;
         }
         clinic.registerPet(ownerName, pet);
         System.out.println("Registered " + pet + " for " + ownerName + ".");
@@ -97,8 +104,12 @@ public class ClinicConsole {
                 return new Dog(name, age, weight);
             }
             case "cat": {
-                boolean indoor = ask("Does it live indoors? (y/n): ").equalsIgnoreCase("y");
-                return new Cat(name, age, indoor);
+                String indoor = ask("Does it live indoors? (y/n): ").toLowerCase();
+                if (!indoor.equals("y") && !indoor.equals("n")) {
+                    System.out.println("Please answer y or n.");
+                    return null;
+                }
+                return new Cat(name, age, indoor.equals("y"));
             }
             case "rabbit":
                 return new Rabbit(name, age);
@@ -222,7 +233,8 @@ public class ClinicConsole {
 
     private double toDouble(String answer) {
         try {
-            return Double.parseDouble(answer);
+            double number = Double.parseDouble(answer);
+            return Double.isFinite(number) ? number : -1;
         } catch (NumberFormatException wasNotANumber) {
             return -1;
         }
