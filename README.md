@@ -8,6 +8,41 @@ It is built for the clinic staff, who need to register owners and pets, record v
 which pets are due for a check-up and give an owner their bill. The project covers classes
 and objects, encapsulation, inheritance with an abstract class, polymorphism and enums.
 
+## See it run
+
+The program starts with sample data, so there is something to show straight away. Here we ask
+for Ada's bill, then for every pet's sound:
+
+```text
+Welcome to PawKAI Veterinary Clinic.
+
+> 4
+Owner's name: Ada Lovelace
+  Rex: CHECKUP in month 1 - 2400.00 lek
+  Bun: TREATMENT in month 2 - 6500.00 lek
+Total for Ada Lovelace: 8900.00 lek
+
+> 5
+  Rex: Ham ham!
+  Bun: Squeak squeak!
+  Mia: Meow!
+  Luna: Meow!
+  Max: Ham ham!
+```
+
+*The menu is printed before every `>`. It is left out here to keep the example short.*
+
+### The menu
+
+| Option | Action |
+|:---:|---|
+| **1** | Register an owner and a pet |
+| **2** | Record a visit |
+| **3** | Show the pets due for a check-up |
+| **4** | Show an owner's bill |
+| **5** | Show all pets, each with its own sound |
+| **0** | Quit |
+
 ## What it does
 
 - **Owners and pets:** each owner has contact details and a list of pets. Only the owner changes that list.
@@ -71,18 +106,6 @@ javac -d out $(find src -name "*.java")
 ```bash
 java -cp out Main
 ```
-
-The program opens a menu with these actions:
-
-| Option | Action |
-|---|---|
-| 1 | Register an owner and a pet |
-| 2 | Record a visit |
-| 3 | Show the pets due for a check-up |
-| 4 | Show an owner's bill |
-| 5 | Show all pets, each with its own sound |
-| 0 | Quit |
-
 
 ## Roadmap
 
